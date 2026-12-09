@@ -1,4 +1,4 @@
-### Hi, I'm Jamie 👋
+### Hi, I'm Jamie
 
 Economics senior at the **University of Michigan** (graduating May 2027), interested in **risk, fraud, and credit analytics.**
 
